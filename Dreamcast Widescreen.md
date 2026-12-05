@@ -142,8 +142,8 @@
 | Evil Dead: Hail to the King | NA | ??? | ??? | ??? | ??? | |
 | Evil Dead: Hail to the King | EU | ??? | ??? | ??? | ??? | |
 | Evolution: The World of Sacred Device | JP | None | Clipping | ??? | ??? | |
-| Evolution: The World of Sacred Device | NA | None | Clipping | ??? | ??? | |
-| Evolution: The World of Sacred Device | EU | None | Clipping | Perfect | ??? | 02304870 3F400000 |
+| Evolution: The World of Sacred Device | NA | None | Clipping in battles and town | Perfect | ??? | 023047F0 3F400000 |
+| Evolution: The World of Sacred Device | EU | None | Clipping in battles and town | Perfect | ??? | 02304870 3F400000 |
 | Evolution 2: Far Off Promise | JP | ??? | ??? | ??? | ??? | |
 | Evolution 2: Far Off Promise | NA | ??? | ??? | Perfect | ??? | 0236C76C 3F400000, 0236C73C 43F00000 |
 | Evolution 2: Far Off Promise | EU | ??? | ??? | Perfect | ??? | 0236CE5C 43F00000, 0236CE8C 3F400000 |
