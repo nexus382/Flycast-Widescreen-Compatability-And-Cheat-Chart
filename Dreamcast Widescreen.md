@@ -468,10 +468,10 @@
 | Spawn: In the Demon's Hand | NA | ??? | ??? | Perfect | NATIVE | 02017C58 3A99999A, 0217F20 3A99999A | |
 | Spawn: In the Demon's Hand | EU | ??? | ??? | Perfect | ??? | 02017C78 3A99999A, 0217F40 3A99999A | |
 | Spec Ops II: Omega Squad | NA | ??? | ??? | ??? | ??? | |
-| Speed Devils | NA | None | Clipping | None | 010D79E8 0000E400, 0105B6EC 00000444 | |
-| Speed Devils | EU | None | Clipping | None | ??? | |
-| Speed Devils Online Racing | NA | None | Clipping | ??? | ??? | |
-| Speed Devils Online Racing | EU | None | Clipping | ??? | ??? | |
+| Speed Devils | NA | None | Clipping | None | 010D79E8 0000E400, 0105B6EC 00000444 | 2019 forum post lists this pair for T17702N V1.004 as 60 FPS: 010D79E8 0000E400 (FPS) and 0105B6EC 00000444 (timings/speed). It also lists 308CA648 and 3083BB9C as track11.bin offsets; these are disc-file offsets, not CodeBreaker pairs or confirmed cross-region RAM offsets. No dedicated widescreen code located: a 2017 post reports only a zoom modifier, and a 2019 follow-up says forced widescreen clips. A 2015 forum discussion says stock gameplay is not 60 FPS, but gives no frame-count measurement. Published code listing, not gameplay validation. [60 FPS source](https://obscuregamers.com/threads/dreamcast-60fps-codes.61/) · [2017 widescreen thread](https://assemblergames-archive.com/thread-50471-page-73.html) · [2019 follow-up](https://assemblergames-archive.com/thread-50471-page-142.html) · [2015 stock FPS discussion](https://dreamcast-talk.com/forum/viewtopic.php?t=6787) |
+| Speed Devils | EU | None | Clipping | None | ??? | No EU 60 FPS code located in the sources checked; the published pair is for NA T17702N V1.004 (see NA row). No region-specific widescreen code located; the widescreen thread reports only a zoom modifier and clipping when widescreen is forced. |
+| Speed Devils Online Racing | NA | None | Clipping | ??? | ??? | 2026-12-04 web sweep found no dedicated widescreen or 60 FPS code. The published list checked contains ordinary gameplay cheats (nitro, cash, race points), not a widescreen or frame-rate patch. This is a separate title from Speed Devils. [Cheat list](https://www.consoledatabase.com/cheats/segadreamcast/speeddevilsonlineracing/) |
+| Speed Devils Online Racing | EU | None | Clipping | ??? | ??? | No region-specific widescreen or 60 FPS code located in the 2026-12-04 web sweep. Do not assume the Speed Devils NA T17702N V1.004 60 FPS pair applies to Online Racing. |
 | Spider-Man | NA | ??? | ??? | ??? | ??? | |
 | Spider-Man | EU | ??? | ??? | ??? | ??? | |
 | Spirit of Speed 1937 | NA | ??? | ??? | ??? | ??? | |
