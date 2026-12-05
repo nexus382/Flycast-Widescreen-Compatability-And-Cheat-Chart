@@ -19,7 +19,7 @@
 | Aerowings | NA | ??? | ??? | ??? | ??? | |
 | Aerowings | EU | ??? | ??? | ??? | ??? | |
 | Aerowings 2: Airstrike | EU | ??? | ??? | Perfect | ??? | 022A8750 3F400000 |
-| Aerowings 2: Airstrike | NA | ??? | ??? | ??? | ??? | |
+| Aerowings 2: Airstrike | NA | ??? | ??? | ??? | ??? | 022A8648 3F500000; source author was unsure the final value was correct [p.109 #1081](https://assemblergames-archive.com/thread-50471-page-109.html) |
 | Air Force Delta | JP | ??? | ??? | ??? | ??? | |
 | Air Force Delta | NA | ??? | ??? | ??? | ??? | |
 | Alien Front Online | NA | ??? | ??? | Perfect | NATIVE | 02CA20B8 43700000 |
@@ -38,16 +38,16 @@
 | Berserk | JP | ??? | ??? | Perfect | ??? | 0213E8B4 43F00000, 0213E8E4 3F400000 |
 | Blue Stinger | JP | ??? | ??? | Perfect | ??? | 022D6D80 3F400000 |
 | Blue Stinger | NA | ??? | ??? | Perfect | ??? | 022D9CA4 3F400000 |
-| Blue Stinger | EU (En, De) | ??? | ??? | Perfect | ??? | 022DAC44 3F400000 |
-| Blue Stinger | EU (Fr) | ??? | ??? | Perfect | ??? | 022DAB84 3F400000 |
-| Blue Stinger | EU (Es, It) | ??? | ??? | Perfect | ??? | 022D9C84 3F400000 |
+| Blue Stinger | EU (En, De) | ??? | ??? | Perfect | ??? | 022DAC44 3F400000; thread reports language-code mapping remains unclear; PAL VGA use reported [p.65](https://assemblergames-archive.com/thread-50471-page-65.html) |
+| Blue Stinger | EU (Fr) | ??? | ??? | Perfect | ??? | 022DAB84 3F400000; thread reports language-code mapping remains unclear; PAL VGA use reported [p.65](https://assemblergames-archive.com/thread-50471-page-65.html) |
+| Blue Stinger | EU (Es, It) | ??? | ??? | Perfect | ??? | 022D9C84 3F400000; thread reports language-code mapping remains unclear; PAL VGA use reported [p.65](https://assemblergames-archive.com/thread-50471-page-65.html) |
 | Boarder Zone | NA | ??? | ??? | ??? | ??? | |
 | Bomber Hehhe! | JP | ??? | ??? | Perfect | ??? | 02286E2C 43F00000, 02286E5C 3F400000 |
 | Bomberman Online | NA | ??? | ??? | Perfect | NATIVE | 02387B84 43F00000, 02387BB4 3F400000 |
 | Bomberman Online | JP | ??? | ??? | ??? | ??? | |
 | Boku no Tennis Jinsei | JP | ??? | ??? | ??? | ??? | |
 | Boku Doraemon | JP | ??? | ??? | ??? | ??? | |
-| Buggy Heat | JP | ??? | ??? | Perfect | ??? | 02042F3C 4384BC09 |
+| Buggy Heat | JP | ??? | ??? | Perfect | 0215584F 15665401 | 02042F3C 4384BC09; labeled 60 FPS; scope/test result not stated [p.75 #745](https://assemblergames-archive.com/thread-50471-page-75.html) |
 | Bust-A-Move 4 | NA | ??? | ??? | ??? | NATIVE | |
 | Bust-A-Move 4 | EU | ??? | ??? | ??? | ??? | |
 | Bust-A-Move 3000 | JP | ??? | ??? | ??? | ??? | |
@@ -82,29 +82,31 @@
 | Coaster Works | EU | ??? | ??? | Perfect | ??? | 02315300 43F00000, 02315334 3FAAAAAB |
 | Confidential Mission | JP | ??? | ??? | ??? | ??? | |
 | Confidential Mission | NA | ??? | ??? | ??? | NATIVE | |
-| Confidential Mission | EU | ??? | ??? | ??? | ??? | |
+| Confidential Mission | EU | ??? | ??? | ??? | ??? | 022F0D58 43700000; reported to reset in emulator, reportedly needs real hardware [post #780150](https://assemblergames-archive.com/thread-50471-post-780150.html#pid780150) |
 | Cool Boarders | JP | ??? | ??? | Perfect | ??? | 021C8A98 3F400000 |
+| Cool Boarders | Unspecified | ??? | ??? | ??? | ??? | 0219C1BC 3F8CCCCD, 021600C8 3F400000; region/revision not stated; differs from JP chart row [post #778340](https://assemblergames-archive.com/thread-50471-post-778340.html#pid778340) |
 | Cool Cool Toon | JP | ??? | ??? | Perfect | NATIVE | 0260B59C 3F400000 |
-| Cosmic Smash | JP | ??? | ??? | Perfect | NATIVE | 02240FAC 3F400000 |
+| Cosmic Smash | JP | ??? | ??? | Perfect | NATIVE | 02240FAC 3F400000; alternate 023D6728 43700000 conflicts with listed pair; region/version testing needed [post #779128](https://assemblergames-archive.com/thread-50471-post-779128.html#pid779128) |
 | Cosmic Smash | EU | ??? | ??? | ??? | ??? | |
 | Crazy Taxi | NA | None | Clips | Perfect | NATIVE | 022B08B0 43700000 |
 | Crazy Taxi | EU | None | ??? | Perfect | ??? | 022B3410 43700000 |
 | Crazy Taxi | JP | None | ??? | ??? | ??? | |
 | Crazy Taxi 2 | NA | None | Lite Clipping | Perfect | NATIVE | 022BDDD0 43700000 |
 | Crazy Taxi 2 | EU | None | ??? | Perfect | ??? | 022BFB70 43700000 |
+| Crazy Taxi 2 | JP | ??? | ??? | ??? | ??? | 022FBBD0 43800000 is an overwide zoom/FOV value, not confirmed 16:9 [post #777476](https://assemblergames-archive.com/thread-50471-post-777476.html#pid777476) [post #778072](https://assemblergames-archive.com/thread-50471-post-778072.html#pid778072) |
 | Cyber Troopers Virtual-On: Oratorio Tangram | NA | ??? | ??? | Perfect | NATIVE | 02016D94 44234E73 |
 | Cyber Troopers Virtual-On: Oratorio Tangram | JP | ??? | ??? | ??? | ??? | |
-| D2 | NA | ??? | ??? | Perfect | ??? | 024B5CF4 3F400000, 024B5CC4 43F00000, 023E92A0 00000000, 023E92A8 00000000, 023E92C0 00000000, 023E92C8 00000000 |
+| D2 | NA | ??? | ??? | Perfect | 0254288C 00000000, 02542890 00000000 (unverified) | 024B5CF4 3F400000, 024B5CC4 43F00000, 023E92A0 00000000, 023E92A8 00000000, 023E92C0 00000000, 023E92C8 00000000; thread says this may affect menus only; no successful in-game test [post #785530](https://assemblergames-archive.com/thread-50471-post-785530.html#pid785530) |
 | D2 | JP | ??? | ??? | Perfect | ??? | 024CF42C 43F00000, 024CF45C 3F400000, 023E1A36 08010000, 023E1A34 00000000, 023E1A3C 00000000, 023E1A54 00000000, 023E1A5C 00000000 |
 | D2 | EU | ??? | ??? | ??? | ??? | |
 | Daytona USA | EU | None | ??? | Perfect | ??? | 021FE270 43700000 |
-| Daytona USA | NA | None | Perfect | ??? | NATIVE | |
+| Daytona USA | NA | None | Perfect | ??? | NATIVE | 021FC6D0 43700000 [post #778340](https://assemblergames-archive.com/thread-50471-post-778340.html#pid778340) |
 | Daytona USA | JP | None | ??? | ??? | ??? | |
 | Deadly Skies | EU | None | ??? | Perfect | ??? | 029821D4 3F400000 |
 | Dead or Alive 2 | EU | None | ??? | Perfect | ??? | 022E5530 43700000 |
 | Dead or Alive 2 | NA | None | ??? | Perfect | NATIVE | 022F0670 43700000 |
 | Dead or Alive 2 | JP | ??? | ??? | Perfect | ??? | 022FF798 43700000 |
-| Dead or Alive 2: Limited Edition | JP | ??? | ??? | Perfect | ??? | 022FBBD0 43700000 |
+| Dead or Alive 2: Limited Edition | JP | ??? | ??? | Perfect | ??? | 022FBBD0 43700000; additional JP writes 020D3FB0 3FE38E39, 020814E8 3FE38E39, 020804CC 3FE38E39; author says final write may suffice; earlier 43800000 value is overwide [p.109 #1081](https://assemblergames-archive.com/thread-50471-page-109.html) [post #777476](https://assemblergames-archive.com/thread-50471-post-777476.html#pid777476); earlier zoom WIP 022FBC0C 3F733333 or 3F88F5C3; HUD 021E6658 4414C000; zoom-out clips and HUD obscures lower menu options [p.79 #783](https://assemblergames-archive.com/thread-50471-page-79.html); earlier 022FBBD0 43800000 zoom value is overwide and can affect a character [post #777476](https://assemblergames-archive.com/thread-50471-post-777476.html#pid777476) |
 | Death Crimson 2 | JP | ??? | ??? | Perfect | ??? | 02819F44 43F00000, 02819F74 3F400000 |
 | Death Crimson OX | JP | ??? | ??? | ??? | ??? | |
 | Death Crimson OX | NA | ??? | ??? | Perfect | NATIVE | 028BD5B4 43F00000, 028BD5E4 3F400000 |
@@ -130,7 +132,7 @@
 | Dynamite Cop | EU | ??? | ??? | Perfect | ??? | 024FCBC0 43700000 |
 | Ecco the Dolphin: Defender of the Future | JP | ??? | ??? | ??? | ??? | |
 | Ecco the Dolphin: Defender of the Future | NA | ??? | ??? | ??? | 0103337C 00000009 | |
-| Ecco the Dolphin: Defender of the Future | EU | ??? | ??? | Perfect | ??? | 02275418 49D9A5DA, 02040E68 3F100000, 02040D1C 3F100000 |
+| Ecco the Dolphin: Defender of the Future | EU | ??? | ??? | Perfect | ??? | 02275418 49D9A5DA, 02040E68 3F100000, 02040D1C 3F100000; additional no-black-bars code 02328C5C 00000280 [p.80 #796](https://assemblergames-archive.com/thread-50471-page-80.html) |
 | ECW Anarchy Rulz | NA | ??? | ??? | ??? | ??? | |
 | ECW Hardcore Revolution | NA | ??? | ??? | ??? | ??? | |
 | ECW Hardcore Revolution | EU | ??? | ??? | ??? | ??? | |
@@ -143,9 +145,9 @@
 | Evil Dead: Hail to the King | EU | ??? | ??? | ??? | ??? | |
 | Evolution: The World of Sacred Device | JP | None | Clipping | ??? | ??? | |
 | Evolution: The World of Sacred Device | NA | None | Clipping in battles and town | Perfect | ??? | 023047F0 3F400000 |
-| Evolution: The World of Sacred Device | EU | None | Clipping in battles and town | Perfect | ??? | 02304870 3F400000 |
+| Evolution: The World of Sacred Device | EU | None | Clipping in battles and town | Perfect | ??? | 02304870 3F400000; alternative 022135E0 3F400000; use instead of 02304870 3F400000 [post #781353](https://assemblergames-archive.com/thread-50471-post-781353.html#pid781353) |
 | Evolution 2: Far Off Promise | JP | ??? | ??? | ??? | ??? | |
-| Evolution 2: Far Off Promise | NA | ??? | ??? | Perfect | ??? | 0236C76C 3F400000, 0236C73C 43F00000 |
+| Evolution 2: Far Off Promise | NA | ??? | ??? | Perfect | ??? | 0236C76C 3F400000, 0236C73C 43F00000; wider-FOV alternative 0236C76C 3F400000, 0236C73C 43A00000; current 43F00000 is another setting [post #781353](https://assemblergames-archive.com/thread-50471-post-781353.html#pid781353) |
 | Evolution 2: Far Off Promise | EU | ??? | ??? | Perfect | ??? | 0236CE5C 43F00000, 0236CE8C 3F400000 |
 | Exhibition of Speed | EU | ??? | ??? | ??? | ??? | |
 | Expendable | EU | ??? | ??? | ??? | ??? | |
@@ -158,9 +160,10 @@
 | F355 Challenge: Passione Rossa | JP | ??? | ??? | Perfect | ??? | 023235D4 00004000 |
 | F355 Challenge: Passione Rossa | NA | ??? | ??? | ??? | NATIVE | |
 | F355 Challenge: Passione Rossa | EU | ??? | ??? | Perfect | ??? | 022C6B7C 00004000 |
+| Fatal Fury: Mark of the Wolves | NA | ??? | ??? | ??? | ??? | experimental border-removal writes 022977B0 FFFFFFFF, 022977E4 FFFFFFFF, 02297824 FFFFFFFF, 02297864 FFFFFFFF, 022978A4 FFFFFFFF, 022978E4 FFFFFFFF; bottom removal leaves a black bar or exposes floor limits [p.77 #770](https://assemblergames-archive.com/thread-50471-page-77.html) |
 | Fighting Force 2 | NA | ??? | ??? | ??? | ??? | |
 | Fighting Force 2 | EU | ??? | ??? | ??? | ??? | |
-| Fighting Vipers 2 | JP | ??? | ??? | Perfect | NATIVE | 023D3AF0 43700000 |
+| Fighting Vipers 2 | JP | ??? | ??? | Perfect | NATIVE | 023D3AF0 43700000; earlier 023D3AF0 43800000 value is overwide; current 43700000 is the 16:9 setting [post #777476](https://assemblergames-archive.com/thread-50471-post-777476.html#pid777476) [post #778072](https://assemblergames-archive.com/thread-50471-post-778072.html#pid778072) |
 | Fighting Vipers 2 | EU | ??? | ??? | Perfect | ??? | 023D3B10 43700000 |
 | Fire Pro Wrestling D | JP | ??? | ??? | Perfect | NATIVE | 021A39C0 3F400000 |
 | Flag to Flag: CART Racing | JP | ??? | ??? | ??? | ??? | |
@@ -170,8 +173,8 @@
 | Frame Gride | JP | ??? | ??? | Perfect | ??? | 02586290 3F400000, 02586260 43F00000 |
 | Frogger 2: Swampy's Revenge | NA | ??? | ??? | ??? | NATIVE | |
 | Frogger 2: Swampy's Revenge | EU | ??? | ??? | ??? | ??? | |
-| Fur Fighters | NA | ??? | ??? | Perfect | ??? | 0255A374 3FAAAAAB |
-| Fur Fighters | EU | ??? | ??? | Perfect | ??? | 0255A354 3FAAAAAB |
+| Fur Fighters | NA | ??? | ??? | Perfect | 003138C8 00000001 | 0255A374 3FAAAAAB; v2.001; rolling demo/autoplay, some cutscenes and item rotations reportedly run double speed; demo v1.000 code is 002D9B10 00000001 [post #784387](https://assemblergames-archive.com/thread-50471-post-784387.html#pid784387); alternate source value 023138C8 0000001 is malformed and conflicts with the complete 003138C8 form [post #785714](https://assemblergames-archive.com/thread-50471-post-785714.html#pid785714) |
+| Fur Fighters | EU | ??? | ??? | Perfect | ??? | 0255A354 3FAAAAAB; PAL v1.003 FPS value was posted as malformed 023138A8 0000001; not safe to treat as complete [post #785639](https://assemblergames-archive.com/thread-50471-post-785639.html#pid785639) |
 | Gauntlet Legends | NA | ??? | ??? | ??? | ??? | |
 | Gauntlet Legends | EU | ??? | ??? | Perfect | ??? | 022E7CD0 43BEAE39, 022E7D04 3DCCCCCD, 022E7D10 44A00000, 022E7D0C C4200000 |
 | Giant Killers | EU | ??? | ??? | ??? | ??? | |
@@ -184,9 +187,9 @@
 | Golem no Maigo | JP | ??? | ??? | Perfect | ??? | 02282604 43F00000, 02282634 3F400000 |
 | Grand Theft Auto 2 | NA | ??? | ??? | ??? | ??? | |
 | Grand Theft Auto 2 | EU | ??? | ??? | ??? | ??? | |
-| Grandia II | JP | ??? | ??? | ??? | ??? | |
-| Grandia II | NA | ??? | ??? | ??? | 60fps battles 0D301582 00008BFB, 01301582 00000009, 17F2 offset track5.bin | |
-| Grandia II | EU | ??? | ??? | ??? | ??? | |
+| Grandia II | JP | ??? | ??? | ??? | 02300010 00140000 (60 FPS battles) | battle-only; repeated in a later post; no successful test result stated [p.47 #470](https://assemblergames-archive.com/thread-50471-page-47.html) [p.134 #1334](https://assemblergames-archive.com/thread-50471-page-134.html) |
+| Grandia II | NA | ??? | ??? | ??? | 60fps battles 0D301582 00008BFB, 01301582 00000009, 17F2 offset track5.bin; alternate v1.001 battle code 02300010 00041400 | enable alternate only after battle starts or battle screen will not render [post #784387](https://assemblergames-archive.com/thread-50471-post-784387.html#pid784387) |
+| Grandia II | EU | ??? | ??? | ??? | 02300010 00140000 (PAL v1.000, 60 FPS battles) | 023FB91C 3FA66666, 023FB8E0 3F400000; PAL 60 FPS battles code 02300010 00140000 reported on real hardware [post #779807](https://assemblergames-archive.com/thread-50471-post-779807.html#pid779807) [post #785250](https://assemblergames-archive.com/thread-50471-post-785250.html#pid785250) |
 | Gun Spike | JP | ??? | ??? | Perfect | ??? | 02BC3C94 440A7C9A |
 | Gunbird 2 | JP | ??? | ??? | ??? | ??? | |
 | Gunbird 2 | NA | ??? | ??? | ??? | NATIVE | |
@@ -194,7 +197,8 @@
 | Gundam Side Story 0079: Rise from the Ashes | JP | ??? | ??? | ??? | ??? | |
 | Gundam Side Story 0079: Rise from the Ashes | NA | ??? | ??? | Perfect | ??? | 0288E780 3F400000 |
 | Gurumi Oukoku: Animal Land | JP | ??? | ??? | ??? | ??? | |
-| Headhunter | EU | ??? | ??? | Perfect | ??? | 0223FCC4 44558000 |
+| Half-Life | Unreleased (A799F10 v1.004) | ??? | ??? | ??? | ??? | 02C3D6BC 00363031, 02D204A8 00000356, 02D32FC8 00000280, 02C7CF84 00000280, 02D20548 00000280; loading screen off-center [p.77 #765](https://assemblergames-archive.com/thread-50471-page-77.html) |
+| Headhunter | EU | ??? | ??? | Perfect | ??? | 0223FCC4 44558000; alternate PAL address 0204E9EC 44558000 conflicts with listed address [p.94 #934](https://assemblergames-archive.com/thread-50471-page-94.html) |
 | Heavy Metal: Geomatrix | JP | ??? | ??? | ??? | ??? | |
 | Heavy Metal: Geomatrix | NA | ??? | ??? | ??? | NATIVE | |
 | Heavy Metal: Geomatrix | EU | ??? | ??? | ??? | ??? | |
@@ -206,7 +210,7 @@
 | Hydro Thunder | EU | ??? | ??? | ??? | ??? | |
 | Illbleed | JP | ??? | ??? | ??? | ??? | |
 | Illbleed | NA | ??? | ??? | Perfect | NATIVE | 021C8A98 3F400000 |
-| Industrial Spy: Operation Espionage | JP | ??? | ??? | ??? | ??? | |
+| Industrial Spy: Operation Espionage | JP | ??? | ??? | ??? | ??? | 02DCC788 3F400000 [p.72](https://assemblergames-archive.com/thread-50471-page-72.html) |
 | Industrial Spy: Operation Espionage | NA | ??? | ??? | ??? | ??? | |
 | Irides: Master of Blocks | JP | ??? | ??? | ??? | ??? | |
 | Iron Aces | JP | ??? | ??? | ??? | ??? | |
@@ -215,10 +219,10 @@
 | Jazz Jack Rabbit | NA | ??? | ??? | ??? | ??? | |
 | Jeremy McGrath Supercross 2000 | NA | ??? | ??? | ??? | ??? | |
 | Jet Grind Radio | NA | ??? | ??? | Perfect | ??? | 0232E0FC 43F00000, 0232E12C 3F400000 |
-| Jet Set Radio | JP | ??? | ??? | Perfect | ??? | 02327A8C 3F400000, 02327A5C 43F00000 |
+| Jet Set Radio | JP | ??? | ??? | ??? | ??? | 02327A8C 3F400000, 02327A5C 43F00000; thread reports this JP code crashes at the title screen [p.43](https://assemblergames-archive.com/thread-50471-page-43.html) |
 | Jet Set Radio | EU | ??? | ??? | Perfect | ??? | 0232F9EC 3F400000, 0232F9BC 43F00000 |
 | Jojo's Bizarre Adventure | JP | ??? | ??? | ??? | ??? | |
-| Jojo's Bizarre Adventure | NA | ??? | ??? | ??? | NATIVE | |
+| Jojo's Bizarre Adventure | NA | ??? | ??? | ??? | NATIVE | WIP: 023FD0D0 3F400000 or 023FD0D0 3F19999A; Cheat Engine only, far/near camera changes miss transitions [p.82 #811](https://assemblergames-archive.com/thread-50471-page-82.html) |
 | Jojo's Bizarre Adventure | EU | ??? | ??? | ??? | ??? | |
 | Kao the Kangaroo | NA | ??? | ??? | Perfect | NATIVE | 022780A8 43700000 |
 | Kao the Kangaroo | EU | ??? | ??? | Perfect | ??? | 02278508 43700000 |
@@ -236,12 +240,12 @@
 | Last Blade 2: Heart of the Samurai | NA | ??? | ??? | ??? | NATIVE | |
 | Le Mans 24 Hours | EU | ??? | ??? | Perfect | ??? | 0229B90C 3F400000 |
 | Legacy of Kain: Soul Reaver | NA | ??? | ??? | ??? | NATIVE | |
-| Legacy of Kain: Soul Reaver | EU | ??? | ??? | Perfect | ??? | 02129FA0 3EF55555, 0212A9BC 3EF55555, 021C9FDC 000000F0 |
+| Legacy of Kain: Soul Reaver | EU | ??? | ??? | Clipping | ??? | 02129FA0 3EF55555, 0212A9BC 3EF55555, 021C9FDC 000000F0; current 3EF55555 pair is reported to work with slight clipping, but a later post questions the ratio; 3EF00000 is only an inferred correction, not a posted complete replacement [post #783915](https://assemblergames-archive.com/thread-50471-post-783915.html#pid783915) [post #785256](https://assemblergames-archive.com/thread-50471-post-785256.html#pid785256) |
 | Looney Tunes: Space Race | NA | ??? | ??? | Perfect | ??? | 022198EC 3F400000 |
 | Looney Tunes: Space Race | EU | ??? | ??? | ??? | ??? | |
 | Magforce Racing | EU | ??? | ??? | ??? | ??? | |
 | Maken X | NA | ??? | ??? | Perfect | NATIVE | 0230CB4C 3F400000 |
-| Maken X | EU | ??? | ??? | Perfect | ??? | 0233818C 3FA66666 |
+| Maken X | EU | ??? | ??? | Perfect | ??? | 0231290C 3F400000; PAL code attribution corrected [post #778575](https://assemblergames-archive.com/thread-50471-post-778575.html#pid778575) |
 | Mars Matrix: Hyper Solid Shooting | JP | ??? | ??? | ??? | ??? | |
 | Mars Matrix: Hyper Solid Shooting | NA | ??? | ??? | ??? | NATIVE | |
 | Marvel vs. Capcom: Clash of Super Heroes | JP | ??? | ??? | ??? | ??? | |
@@ -250,12 +254,12 @@
 | Marvel vs. Capcom 2: New Age of Heroes | JP | ??? | ??? | Perfect | ??? | 022FE2C0 43700000, 0228FB38 3F400000, 02290680 3F400000, 022900DC 3F400000, 02290C24 3F400000, 022911C8 3F400000, 0229176C 3F400000 | |
 | Marvel vs. Capcom 2: New Age of Heroes | NA | ??? | ??? | Perfect | NATIVE | 022D6B18 43700000, 02268390 3F400000, 02268ED8 3F400000, 02268934 3F400000, 0226947C 3F400000, 02269A20 3F400000, 02269FC4 3F400000 | |
 | Marvel vs. Capcom 2: New Age of Heroes | EU | ??? | ??? | ??? | ??? | |
-| Max Steel: Covert Missions | NA | ??? | ??? | Perfect | ??? | 02551B80 3F400000 or 0114ED84 00000009 | |
+| Max Steel: Covert Missions | NA | ??? | ??? | Perfect | ??? | 02551B80 3F400000 or 0114ED84 00000009; alternate 02441BAC 3F400000; conflicts with listed address [post #780907](https://assemblergames-archive.com/thread-50471-post-780907.html#pid780907) | |
 | MDK2 | NA | ??? | ??? | ??? | 01012CF6 00000009, 10B3CBC6 offset track31.bin | |
-| MDK2 | EU | ??? | ??? | ??? | ??? | |
+| MDK2 | EU | ??? | ??? | ??? | ??? | 020C7CA5 68000002; PAL candidate [p.70 #697](https://assemblergames-archive.com/thread-50471-page-70.html) |
 | Metropolis Street Racer | EU v1.001 | ??? | ??? | Perfect | ??? | 02107FDC 3F99999A, 0211253C 3F900000 |
 | Metropolis Street Racer | EU v1.009 | ??? | ??? | Perfect | ??? | 02106B5C 3F99999A, 021111F4 3F900000 |
-| Metropolis Street Racer | NA | ??? | ??? | Perfect | ??? | 0210A01C 3F99999A, 021146FC 3F900000 | |
+| Metropolis Street Racer | NA | ??? | ??? | Perfect | ??? | 0210A01C 3F99999A, 021146FC 3F900000; sample demo MK0001 v0.800 only: 00137F0C 00000001 plus 021539AC 42700000; both writes required; handling changes heavily [post #784387](https://assemblergames-archive.com/thread-50471-post-784387.html#pid784387) | |
 | Midway's Greatest Arcade Hits Volume 1 | NA | ??? | ??? | ??? | ??? | |
 | Midway's Greatest Arcade Hits Volume 2 | NA | ??? | ??? | ??? | ??? | |
 | Millennium Racer Y2K Fighters | JP | ??? | ??? | Perfect | ??? | 021CAEAC 43F00000, 021CAEDC 3F400000 | |
@@ -266,7 +270,7 @@
 | Moero! Justice Gakuen | JP | ??? | ??? | Perfect | ??? | 02426B74 43F00000 |
 | Morita Shogi | JP | ??? | ??? | ??? | ??? | |
 | Mortal Kombat Gold | NA | ??? | ??? | Perfect | NATIVE | 02337B8C 3FA66666 |
-| Mortal Kombat Gold | EU | ??? | ??? | Perfect | ??? | 0231290C 3F400000 |
+| Mortal Kombat Gold | EU | ??? | ??? | Perfect | ??? | 0233818C 3FA66666; PAL v1.006 [post #780907](https://assemblergames-archive.com/thread-50471-post-780907.html#pid780907) |
 | Mr. Driller | JP | ??? | ??? | ??? | ??? | |
 | Mr. Driller | EU | ??? | ??? | Perfect | ??? | 021A5D40 3F59999A, 021A5D18 44084000, 021A5D38 3FB1EB85, 021A5D34 3FAAAAAB, 021A5D30 3F800000, 021A5D3C 3FA66666, 021A5D0C C31B0000, 021A5D08 42700000, 021ACB78 44160000 |
 | Ms. Pac-Man Maze Madness | NA | ??? | ??? | ??? | NATIVE | |
@@ -292,18 +296,19 @@
 | NFL Quarterback Club 2001 | NA | ??? | ??? | ??? | ??? | |
 | NHL 2K | NA | ??? | ??? | ??? | NATIVE | |
 | NHL 2K2 | NA | ??? | ??? | ??? | NATIVE | |
-| Nightmare Creatures II | NA | ??? | ??? | ??? | ??? | |
+| Nightmare Creatures II | NA | ??? | ??? | ??? | ??? | 02CDE848 3F400000, 02CDE844 3FA00000; US v1.000; effect/test not stated [p.45 #445](https://assemblergames-archive.com/thread-50471-page-45.html) |
 | Nightmare Creatures II | EU | ??? | ??? | ??? | ??? | |
-| Omikron: The Nomad Soul | EU | ??? | ??? | ??? | ??? | |
+| Omikron: The Nomad Soul | EU | ??? | ??? | ??? | ??? | 02055630 3FE38E39, 02055638 0C0EFA35; reported PAL/UK only, absent in author's US copy [p.109 #1081](https://assemblergames-archive.com/thread-50471-page-109.html) |
 | Ooga Booga | NA | ??? | ??? | ??? | NATIVE | |
-| Outrigger | JP | ??? | ??? | Perfect | ??? | 0283E284 43700000 |
-| Outrigger | EU | ??? | ??? | Perfect | ??? | 0287B5A4 43700000 |
+| Outtrigger | JP | ??? | ??? | Perfect | ??? | 0283E284 43700000; earlier 43800000 is overwide, not 16:9 [post #777476](https://assemblergames-archive.com/thread-50471-post-777476.html#pid777476) [post #778072](https://assemblergames-archive.com/thread-50471-post-778072.html#pid778072) |
+| Outtrigger | EU | ??? | ??? | Perfect | ??? | 0287B5A4 43700000; PAL v1.001, source post provides no test result [post #785085](https://assemblergames-archive.com/thread-50471-post-785085.html#pid785085) |
+| Outtrigger | NA | ??? | ??? | ??? | ??? | 0283E284 43700000; reported tested on original hardware [p.134 #1333](https://assemblergames-archive.com/thread-50471-page-134.html) |
 | Panzer Front | JP | ??? | ??? | ??? | ??? | |
 | Pen Pen TriIcelon | JP | ??? | ??? | Perfect | ??? | 021C3828 3F400000 |
 | Pen Pen | EU | ??? | ??? | Perfect | ??? | 021EEE78 3F400000 |
 | Pen Pen | NA | ??? | ??? | ??? | NATIVE | |
 | Phantasy Star Online | JP | ??? | ??? | Perfect | ??? | 0257E344 43D20000, 02091794 3FA66666 |
-| Phantasy Star Online | NA | ??? | ??? | Perfect | ??? | 02548E84 43D20000, 020925A4 3FA66666 |
+| Phantasy Star Online | NA | ??? | ??? | Perfect | 02575508 00000000 (thread labels 60 FPS / 2x speed) | 02548E84 43D20000, 020925A4 3FA66666; [p.37 #365](https://assemblergames-archive.com/thread-50471-page-37.html); no test result stated |
 | Phantasy Star Online | EU | ??? | ??? | Perfect | ??? | 02548E04 43E80000, 020923C0 3F966666 |
 | Phantasy Star Online Ver. 2 | JP | ??? | ??? | ??? | ??? | |
 | Phantasy Star Online Ver. 2 | NA | ??? | ??? | Perfect | ??? | 020A3138 3F911111, 0258C8CC 43F00000 |
@@ -319,13 +324,13 @@
 | Power Stone | JP | ??? | ??? | ??? | ??? | |
 | Power Stone | NA | ??? | ??? | Perfect | NATIVE | 027FCEE8 43700000 |
 | Power Stone | EU | ??? | ??? | Perfect | ??? | 027FD3C8 43700000 |
-| Power Stone 2 | JP | ??? | ??? | Perfect | ??? | 02849AA0 43700000 |
+| Power Stone 2 | JP | ??? | ??? | Perfect | ??? | 02849AA0 43700000; earlier 02849AA0 43800000 value is overwide; current 43700000 is the 16:9 setting [post #777476](https://assemblergames-archive.com/thread-50471-post-777476.html#pid777476) [post #778072](https://assemblergames-archive.com/thread-50471-post-778072.html#pid778072) |
 | Power Stone 2 | NA | ??? | ??? | Perfect | NATIVE | 028689A8 43700000 |
 | Power Stone 2 | EU | ??? | ??? | Perfect | ??? | 02868BA8 43700000 |
 | Pro Pinball: Big Race USA | EU | ??? | ??? | ??? | ??? | |
 | Project Justice | NA | ??? | ??? | Perfect | NATIVE | 0233374C 43F00000 |
 | Project Justice | EU | ??? | ??? | Perfect | ??? | 0233414C 43F00000 |
-| Project Justice | JP | ??? | ??? | ??? | ??? | |
+| Project Justice | JP | ??? | ??? | ??? | ??? | 02426B74 43F00000, 02426B74 43700000, 027FDC80 43700000; conflicting JP candidate posts, unresolved [p.118 #1171](https://assemblergames-archive.com/thread-50471-page-118.html) [p.118 #1173](https://assemblergames-archive.com/thread-50471-page-118.html) [post #782376](https://assemblergames-archive.com/thread-50471-post-782376.html#pid782376) |
 | Propeller Arena | NA | ??? | ??? | Perfect | ??? | 02204308 3FE38E39 |
 | Psychic Force 2012 | JP | ??? | ??? | ??? | ??? | |
 | Psychic Force 2012 | NA | ??? | ??? | ??? | NATIVE | |
@@ -333,7 +338,7 @@
 | Puyo Puyo~n | JP | ??? | ??? | ??? | ??? | |
 | Puyo Puyo 4 | JP | ??? | ??? | ??? | ??? | |
 | Q*Bert | NA | ??? | ??? | ??? | ??? | |
-| Quake III Arena | NA | ??? | ??? | ??? | ??? | |
+| Quake III Arena | NA | ??? | ??? | ??? | ??? | 020FCE04 3F400000; hardware reports tearing/skybox issues and multiplayer bars; later thread says no final perfect code [p.42 #418](https://assemblergames-archive.com/thread-50471-page-42.html) |
 | Quake III Arena | EU | ??? | ??? | ??? | ??? | |
 | Racing Simulation: Monaco Grand Prix | NA | ??? | ??? | ??? | ??? | |
 | Railroad Tycoon II: Gold Edition | NA | ??? | ??? | ??? | ??? | |
@@ -351,7 +356,7 @@
 | Ready 2 Rumble Boxing: Round 2 | EU | ??? | ??? | Perfect | ??? | 021574D8 43700000 |
 | Record of Lodoss War | JP | ??? | ??? | ??? | ??? | |
 | Record of Lodoss War | NA | ??? | ??? | ??? | ??? | |
-| Record of Lodoss War | EU (En) | ??? | ??? | Perfect | ??? | 024FF93C 43F00000, 024FF96C 3F400000 |
+| Record of Lodoss War | EU (En) | ??? | ??? | Perfect | ??? | 024FF93C 43F00000, 024FF96C 3F400000; UK candidate 024FF970 3F9AF5C3; paired source line is literally 204FF93C 43EE0000 and author reports slight GUI pointer misalignment [p.107 #1071](https://assemblergames-archive.com/thread-50471-page-107.html) |
 | Record of Lodoss War | EU (De) | ??? | ??? | Perfect | ??? | 024FF25C 43F00000, 024FF28C 3F400000 |
 | Record of Lodoss War | EU (Fr) | ??? | ??? | Perfect | ??? | 0250499C 43F00000, 025049CC 3F400000 |
 | Red Dog: Superior Firepower | NA | ??? | ??? | ??? | ??? | |
@@ -365,13 +370,13 @@
 | Resident Evil 3: Nemesis | NA | ??? | ??? | ??? | ??? | |
 | Resident Evil 3: Nemesis | EU | ??? | ??? | ??? | ??? | |
 | Resident Evil Code: Veronica | JP | ??? | ??? | ??? | ??? | |
-| Resident Evil Code: Veronica | NA | ??? | ??? | Perfect | ??? | 02329E40 3F400000, 023838D8 43F00000, 023838F8 00000000, 02383918 43F00000, 02383938 00000000 |
+| Resident Evil Code: Veronica | NA | ??? | ??? | Perfect | ??? | 02329E40 3F400000, 023838D8 43F00000, 023838F8 00000000, 02383918 43F00000, 02383938 00000000; base-edition value confirmed in thread [post #778340](https://assemblergames-archive.com/thread-50471-post-778340.html#pid778340) |
 | Resident Evil Code: Veronica | EU (De) | ??? | ??? | Perfect | ??? | 0232A380 3F400000, 02383E18 43F00000, 02383E38 00000000, 02383E58 43F00000, 02383E78 00000000 |
 | Resident Evil Code: Veronica | EU (Fr) | ??? | ??? | Perfect | ??? | 0232A380 3F400000, 02383E18 43F00000, 02383E38 00000000, 02383E58 43F00000, 02383E78 00000000 |
-| Resident Evil Code: Veronica | EU (Es) | ??? | ??? | Perfect | ??? | 0232A3A0 3F400000 |
+| Resident Evil Code: Veronica | EU (Es) | ??? | ??? | Perfect | ??? | 0232A3A0 3F400000; PAL Spanish value confirmed in thread [post #778340](https://assemblergames-archive.com/thread-50471-post-778340.html#pid778340) |
 | Biohazard: Code Veronica: Kanzenban | JP | ??? | ??? | Perfect | ??? | 02344AE1 003F6000 |
 | Resident Evil: Code Veronica X Kanzenban | NA | ??? | ??? | Perfect | ??? | 02344AE1 003F6000 |
-| Rez | EU | ??? | ??? | Perfect | ??? | 020C5EB4 3A888889 |
+| Rez | EU | ??? | ??? | Perfect | 0228E080 00000001 | 020C5EB4 3A888889; labeled 60 FPS; a commenter reports increased lock-on/fire rate; later hardware test confirms widescreen, not clearly this FPS code [p.75 #747](https://assemblergames-archive.com/thread-50471-page-75.html) [p.75 #755](https://assemblergames-archive.com/thread-50471-page-75.html) |
 | Rez | JP | ??? | ??? | ??? | ??? | |
 | Re-Volt | JP | ??? | ??? | ??? | ??? | |
 | Re-Volt | NA | ??? | ??? | ??? | NATIVE | |
@@ -393,7 +398,7 @@
 | Seaman | JP | ??? | ??? | ??? | ??? | |
 | Sega Bass Fishing | JP | ??? | ??? | ??? | ??? | |
 | Sega Bass Fishing | NA | ??? | ??? | ??? | NATIVE | |
-| Sega Bass Fishing | EU | ??? | ??? | ??? | ??? | |
+| Sega Bass Fishing | EU | ??? | ??? | ??? | ??? | 0225F470 43700000 [post #780450](https://assemblergames-archive.com/thread-50471-post-780450.html#pid780450) |
 | Sega Bass Fishing 2 | JP | ??? | ??? | ??? | ??? | |
 | Sega Bass Fishing 2 | NA | ??? | ??? | ??? | NATIVE | |
 | Sega Bass Fishing 2 | EU | ??? | ??? | ??? | ??? | |
@@ -403,8 +408,8 @@
 | Sega Marine Fishing | JP | ??? | ??? | ??? | ??? | |
 | Sega Marine Fishing | NA | ??? | ??? | Perfect | NATIVE | 02495050 43700000 |
 | Sega Marine Fishing | EU | ??? | ??? | ??? | ??? | |
-| Sega Rally 2 | JP | ??? | ??? | ??? | ??? | |
-| Sega Rally 2 | NA | ??? | ??? | ??? | NATIVE | |
+| Sega Rally 2 | JP | ??? | ??? | ??? | ??? | 02BD9BA0 3F400000; reported menu-only/reset behavior in Demul; hardware result uncertain [post #778575](https://assemblergames-archive.com/thread-50471-post-778575.html#pid778575) [post #778846](https://assemblergames-archive.com/thread-50471-post-778846.html#pid778846) |
+| Sega Rally 2 | NA | ??? | ??? | ??? | NATIVE | 02B83A48 3F400000; emulator/hardware results conflict; later hardware attempt failed [post #780150](https://assemblergames-archive.com/thread-50471-post-780150.html#pid780150) |
 | Sega Rally 2 | EU | ??? | ??? | ??? | ??? | |
 | Sega Smash Pack Volume 1 | NA | ??? | ??? | ??? | ??? | |
 | Sega Swirl | NA | ??? | ??? | ??? | ??? | |
@@ -418,41 +423,42 @@
 | Seven Mansions | JP | ??? | ??? | ??? | ??? | |
 | Seventh Cross Evolution | NA | ??? | ??? | Perfect | ??? | 0277A178 3F400000 |
 | Shadow Man | NA | ??? | ??? | Perfect | ??? | 022C03F4 3F400000 |
-| Shadow Man | EU | ??? | ??? | Perfect | ??? | 022C03F8 44558000 |
+| Shadow Man | EU | ??? | ??? | Clipping | ??? | 022C03F4 3F400000; optional zoom 022C03F8 44558000; clipping reported [post #780956](https://assemblergames-archive.com/thread-50471-post-780956.html#pid780956) [p.134 #1332](https://assemblergames-archive.com/thread-50471-page-134.html) |
 | Shanghai Dynasty | JP | ??? | ??? | ??? | ??? | |
 | Shanghai Dynasty | NA | ??? | ??? | ??? | ??? | |
-| Shenmue | JP | ??? | ??? | Perfect | ??? | 0222E8A0 43800000, 021EBE70 7C1EBF00 |
-| Shenmue | NA | ??? | ??? | Perfect | ??? | 02230250 43800000 |
-| Shenmue | EU | ??? | ??? | Perfect | ??? | 02231EF8 43800000, 021EF370 7C1EF400 |
-| Shenmue II | JP | ??? | ??? | Perfect | ??? | 0230D67C 43700000 |
-| Shenmue II | EU | ??? | ??? | Perfect | ??? | 0231186C 43800000 |
+| Shenmue | JP | ??? | ??? | ??? | ??? | 0222E8A0 43800000, 021EBE70 7C1EBF00; thread identifies 43800000 as overwide (256.0), not the 16:9 value 43700000; region-specific JP correction not established [post #778072](https://assemblergames-archive.com/thread-50471-post-778072.html#pid778072) |
+| Shenmue | NA | ??? | ??? | Perfect | ??? | 02230250 43700000; reported 16:9 target; 438E38E4 is a separate 720x480 target; 43800000 is overwide [post #777304](https://assemblergames-archive.com/thread-50471-post-777304.html#pid777304) [post #778072](https://assemblergames-archive.com/thread-50471-post-778072.html#pid778072); alternative 02230250 438E38E4 is the thread's 720x480-equivalent target; 43700000 is the 854x480/16:9 target [post #777304](https://assemblergames-archive.com/thread-50471-post-777304.html#pid777304) |
+| Shenmue | EU | ??? | ??? | ??? | 0220DF3C 00000001 | 02231EF8 43800000, 021EF370 7C1EF400; alternate 02231EF8 43700000 is copied from Shenmue Dojo and untested; existing 43800000 is overwide [post #779243](https://assemblergames-archive.com/thread-50471-post-779243.html#pid779243) [post #778072](https://assemblergames-archive.com/thread-50471-post-778072.html#pid778072); PAL 60 FPS candidate; source warns it doubles game speed [post #783552](https://assemblergames-archive.com/thread-50471-post-783552.html#pid783552) |
+| Shenmue II | JP | ??? | ??? | Perfect | ??? | 0230D67C 43700000; earlier 43800000 value is overwide; current 43700000 is the reported 16:9 target [post #777476](https://assemblergames-archive.com/thread-50471-post-777476.html#pid777476) [post #778072](https://assemblergames-archive.com/thread-50471-post-778072.html#pid778072); earlier zoom write 0230D67C 43800000 is overwide; chart's 43700000 is 16:9 [post #777476](https://assemblergames-archive.com/thread-50471-post-777476.html#pid777476) [post #778072](https://assemblergames-archive.com/thread-50471-post-778072.html#pid778072) |
+| Shenmue II | EU | ??? | ??? | ??? | 02020154 00000001 | 0231186C 43700000; 16:9 value; alternate no-clipping gameplay writes 02311880 C3A00000, 0227E198 35AA359E; cutscenes still crop and extra geometry may slow down [post #777304](https://assemblergames-archive.com/thread-50471-post-777304.html#pid777304) [post #778072](https://assemblergames-archive.com/thread-50471-post-778072.html#pid778072) [p.39 #384](https://assemblergames-archive.com/thread-50471-page-39.html); 60 FPS candidate; author warns it doubles game speed [post #783552](https://assemblergames-archive.com/thread-50471-post-783552.html#pid783552); alternative 0231186C 438E38E4 is the thread's 720x480-equivalent target [post #777304](https://assemblergames-archive.com/thread-50471-post-777304.html#pid777304) |
 | Silent Scope | JP | ??? | ??? | ??? | ??? | |
 | Silent Scope | NA | ??? | ??? | ??? | ??? | |
-| Silent Scope | EU | ??? | ??? | Perfect | ??? | 02D1FB14 3F400000, 02096A4C 3FAAAAAB |
+| Silent Scope | EU | ??? | ??? | Perfect | ??? | 02D1FB14 3F400000, 02096A4C 3FAAAAAB; thread later labels 02D20B44 00000000, 02D20B48 00000000 “useless”; not a confirmed 60 FPS code [post #785943](https://assemblergames-archive.com/thread-50471-post-785943.html#pid785943) |
 | Silver | NA | ??? | ??? | ??? | NATIVE | |
 | Silver | EU | ??? | ??? | ??? | ??? | |
 | Simpsons Skateboarding | NA | ??? | ??? | ??? | ??? | |
 | Skies of Arcadia | JP | ??? | ??? | ??? | ??? | |
 | Skies of Arcadia | NA | ??? | ??? | Perfect | ??? | 02599158 3F400000 |
-| Skies of Arcadia | EU | ??? | ??? | Perfect | ??? | 02502A84 3F400000 |
+| Skies of Arcadia | EU | ??? | ??? | Perfect | ??? | 02502A84 3F400000; superseded wrong-axis candidate 02502A88 3F400000 changes vertical scale; chart's 02502A84 3F400000 is the correction [post #778575](https://assemblergames-archive.com/thread-50471-post-778575.html#pid778575) [post #778825](https://assemblergames-archive.com/thread-50471-post-778825.html#pid778825) |
 | Slave Zero | NA | ??? | ??? | ??? | ??? | |
 | Slave Zero | EU | ??? | ??? | Perfect | ??? | 0217EF68 43F00010 |
 | Smashing Drive | JP | ??? | ??? | ??? | ??? | |
 | Snow Surfers | JP | ??? | ??? | ??? | ??? | |
 | Snow Surfers | EU | ??? | ??? | Perfect | ??? | 021A50EC 43F00000, 021A511C 3F400000 |
 | Soldier of Fortune | NA | ??? | ??? | ??? | ??? | |
-| Sonic Adventure | JP | ??? | ??? | ??? | ??? | |
-| Sonic Adventure | NA | ??? | ??? | Perfect | NATIVE | 0288F5E8 43F00000, 0288F61C 3FAAAAAB |
-| Sonic Adventure | EU | ??? | ??? | Perfect | ??? | 0288F528 43F00000, 0288F55C 3FA66666 |
+| Sonic Adventure | JP | ??? | ??? | ??? | ??? |  |
+| Sonic Adventure | NA | ??? | ??? | Perfect | NATIVE; 01754EBC 00000001, 01754EC4 00000001 | 0288F5E8 43F00000, 0288F61C 3FAAAAAB; thread also gives 60 FPS writes 01754EBC 00000001, 01754EC4 00000001; hardware reportedly sustains 60 only about 25% of the time [post #783188](https://assemblergames-archive.com/thread-50471-post-783188.html#pid783188) |
+| Sonic Adventure | EU | ??? | ??? | Clipping | ??? | 0288F528 43F00000, 0288F55C 3FA66666; source reports right-side clipping [p.140 #1390](https://assemblergames-archive.com/thread-50471-page-140.html) |
 | Sonic Adventure 2 | JP | ??? | ??? | Perfect | ??? | 0228DF28 3F400000, 0228DEF8 43F00000 |
 | Sonic Adventure 2 | NA | ??? | ??? | Perfect | NATIVE | 0228DEF8 43F00000, 0228DF28 3f400000 |
 | Sonic Adventure 2 | EU | ??? | ??? | ??? | ??? | |
+| Sonic Adventure International | Unspecified (HDR-0043 v1.003) | ??? | ??? | ??? | 0075683C 00000001, 00756844 00000001 | Widescreen WIP: 02037040 8C8A1124, 02037044 8C1E2344; shadows remain 4:3. FPS: both 0075683C 00000001 and 00756844 00000001 are required for normal gameplay; menus/Twinkle Circuit already 60 FPS and cutscenes may run double speed [p.109 #1081](https://assemblergames-archive.com/thread-50471-page-109.html) [post #784387](https://assemblergames-archive.com/thread-50471-post-784387.html#pid784387) |
 | Sonic Shuffle | NA | ??? | ??? | Perfect | ??? | 02112A2C 3F400000 |
 | Sonic Shuffle | EU | ??? | ??? | Perfect | ??? | 02110B4C 3F400000 |
 | Sonic Shuffle | JP | ??? | ??? | ??? | ??? | |
 | Sorcerian - Shichisei Mahou no Shito | JP | ??? | ??? | Perfect | ??? | 0225C714 43F00000, 0225C744 3F400000 |
 | Soul Calibur | JP | ??? | ??? | ??? | ??? | |
-| Soul Calibur | NA | ??? | ??? | Perfect | NATIVE | 02266C28 3F400000 |
+| Soul Calibur | NA | ??? | ??? | Perfect | NATIVE | 02266C28 3F400000; thread also reports 022D6138 3F400000 as US, conflicting with EU row address [post #782333](https://assemblergames-archive.com/thread-50471-post-782333.html#pid782333) |
 | Soul Calibur | EU | ??? | ??? | Perfect | ??? | 022D6138 3F400000 |
 | Soul Fighter | NA | ??? | ??? | ??? | NATIVE | |
 | Soul Fighter | EU | ??? | ??? | ??? | ??? | |
@@ -466,7 +472,7 @@
 | Space Channel 5: Part 2 | JP | ??? | ??? | Perfect | ??? | 0214D3E0 3F400000 or 02192DE0 00000001 | |
 | Spawn: In the Demon's Hand | JP | ??? | ??? | Perfect | ??? | 02017C38 3A99999A, 0217F00 3A99999A | |
 | Spawn: In the Demon's Hand | NA | ??? | ??? | Perfect | NATIVE | 02017C58 3A99999A, 0217F20 3A99999A | |
-| Spawn: In the Demon's Hand | EU | ??? | ??? | Perfect | ??? | 02017C78 3A99999A, 0217F40 3A99999A | |
+| Spawn: In the Demon's Hand | EU | ??? | ??? | Perfect | ??? | 02017C78 3A99999A, 0217F40 3A99999A; alternate PAL candidate 02323D30 43700000; reported emulator reset, real hardware reportedly works [post #780450](https://assemblergames-archive.com/thread-50471-post-780450.html#pid780450) | |
 | Spec Ops II: Omega Squad | NA | ??? | ??? | ??? | ??? | |
 | Speed Devils | NA | None | Clipping | None | 010D79E8 0000E400, 0105B6EC 00000444 | 2019 forum post lists this pair for T17702N V1.004 as 60 FPS: 010D79E8 0000E400 (FPS) and 0105B6EC 00000444 (timings/speed). It also lists 308CA648 and 3083BB9C as track11.bin offsets; these are disc-file offsets, not CodeBreaker pairs or confirmed cross-region RAM offsets. No dedicated widescreen code located: a 2017 post reports only a zoom modifier, and a 2019 follow-up says forced widescreen clips. A 2015 forum discussion says stock gameplay is not 60 FPS, but gives no frame-count measurement. Published code listing, not gameplay validation. [60 FPS source](https://obscuregamers.com/threads/dreamcast-60fps-codes.61/) · [2017 widescreen thread](https://assemblergames-archive.com/thread-50471-page-73.html) · [2019 follow-up](https://assemblergames-archive.com/thread-50471-page-142.html) · [2015 stock FPS discussion](https://dreamcast-talk.com/forum/viewtopic.php?t=6787) |
 | Speed Devils | EU | None | Clipping | None | ??? | No EU 60 FPS code located in the sources checked; the published pair is for NA T17702N V1.004 (see NA row). No region-specific widescreen code located; the widescreen thread reports only a zoom modifier and clipping when widescreen is forced. |
@@ -487,7 +493,7 @@
 | Street Fighter Alpha 3 | NA | ??? | ??? | ??? | NATIVE | |
 | Street Fighter Alpha 3 | EU | ??? | ??? | ??? | ??? | |
 | Street Fighter III: 3rd Strike | JP | ??? | ??? | ??? | ??? | |
-| Street Fighter III: 3rd Strike | NA | ??? | ??? | ??? | NATIVE | |
+| Street Fighter III: 3rd Strike | NA | ??? | ??? | ??? | NATIVE | 02E18DA0 3FCCCCCD, 02E18DA4 40000000, 02E18DA8 BE99999A; reported working with 2D background limits [p.118 #1172](https://assemblergames-archive.com/thread-50471-page-118.html) |
 | Street Fighter III: 3rd Strike | EU | ??? | ??? | ??? | ??? | |
 | Street Fighter III: Double Impact | JP | ??? | ??? | ??? | ??? | |
 | Street Fighter III: Double Impact | NA | ??? | ??? | ??? | NATIVE | |
@@ -500,8 +506,9 @@
 | Super Puzzle Fighter II X | JP | ??? | ??? | ??? | NATIVE | |
 | Super Runabout: San Francisco Edition | JP | ??? | ??? | ??? | ??? | |
 | Super Runabout: San Francisco Edition | NA | ??? | ??? | ??? | ??? | |
+| Super Runabout: San Francisco Edition | EU | ??? | ??? | ??? | ??? | 02E2B234 3F800000; PAL v1.002; effect/test result not stated [p.37 #362](https://assemblergames-archive.com/thread-50471-page-37.html) |
 | Surf Rocket Racers | NA | ??? | ??? | Perfect | ??? | 0245CE54 3F400000 |
-| Surf Rocket Racers | EU | ??? | ??? | Perfect | ??? | 0245CED4 3F400000 |
+| Surf Rocket Racers | EU | ??? | ??? | Perfect | ??? | 0245CED4 3F400000; alternate PAL address 021EBF40 3F400000 conflicts with listed 0245CED4 [p.72 #715](https://assemblergames-archive.com/thread-50471-page-72.html) |
 | Suzuki Alstare Extreme Racing | NA | ??? | ??? | ??? | ??? | |
 | Suzuki Alstare Extreme Racing | EU | ??? | ??? | Perfect | ??? | 02CD8950 3F111111 |
 | Sword of the Berserk: Guts' Rage | JP | ??? | ??? | ??? | ??? | |
@@ -526,31 +533,31 @@
 | Tetris 4D | JP | ??? | ??? | Perfect | ??? | 021AAC80 43F00000, 021AACB0 3F400000 |
 | The Grinch | NA | ??? | ??? | ??? | ??? | |
 | The House of the Dead 2 | JP | ??? | ??? | ??? | ??? | |
-| The House of the Dead 2 | NA | ??? | ??? | ??? | ??? | |
-| The House of the Dead 2 | EU | ??? | ??? | ??? | ??? | |
+| The House of the Dead 2 | NA | ??? | ??? | ??? | ??? | 024C6088 43700000 [p.63 #626](https://assemblergames-archive.com/thread-50471-page-63.html) |
+| The House of the Dead 2 | EU | ??? | ??? | ??? | ??? | 024C6708 43700000 [post #778691](https://assemblergames-archive.com/thread-50471-post-778691.html#pid778691) |
 | The King of Fighters '99: Evolution | NA | ??? | ??? | ??? | ??? | |
-| The Ring: Terror's Realm | NA | ??? | ??? | ??? | ??? | |
+| The Ring: Terror's Realm | NA | ??? | ??? | ??? | ??? | 028E7A80 43E10000, 028E7AB4 3FAAAAAA; US v1.002; separate raw render patches have object-culling caveats [p.106 #1067](https://assemblergames-archive.com/thread-50471-page-106.html) [p.122 #1216](https://assemblergames-archive.com/thread-50471-page-122.html) [p.124 #1238](https://assemblergames-archive.com/thread-50471-page-124.html) |
 | The Typing of the Dead | JP | ??? | ??? | ??? | ??? | |
-| The Typing of the Dead | NA | ??? | ??? | ??? | ??? | |
+| The Typing of the Dead | NA | ??? | ??? | ??? | ??? | 0252D1F0 43700000; text stretches and tutorial graphics can cover text; demo bars remain 4:3 [p.108 #1072](https://assemblergames-archive.com/thread-50471-page-108.html) |
 | The Typing of the Dead | EU | ??? | ??? | ??? | ??? | |
 | Time Stalkers | JP | ??? | ??? | ??? | ??? | |
 | Time Stalkers | NA | ??? | ??? | ??? | ??? | |
 | Time Stalkers | EU | ??? | ??? | Perfect | ??? | 0214EFA8 43F00000, 0214EFD8 3F400000 |
 | TNN Motorsports Hardcore Heat | NA | ??? | ??? | ??? | ??? | |
-| Tokyo Bus Guide | JP | ??? | ??? | Perfect | ??? | 02315370 43F00000, 023153A0 3F400000 |
+| Tokyo Bus Guide | JP | ??? | ??? | Perfect | 0234E9BC 00000001 (scope/test unknown) | 02315370 43F00000, 023153A0 3F400000; [post #785761](https://assemblergames-archive.com/thread-50471-post-785761.html#pid785761) |
 | Tokyo Highway Challenge | EU | ??? | ??? | Perfect | ??? | 021D9F10 3F400000 |
 | Tokyo Highway Challenge 2 | EU | ??? | ??? | Perfect | ??? | 0221E4F8 43700000 |
 | Tokyo Xtreme Racer | NA | ??? | ??? | Perfect | NATIVE | 021D9EB0 3F400000 |
-| Tokyo Xtreme Racer 2 | NA | ??? | ??? | Perfect | NATIVE | 0221DEF8 43700000 |
+| Tokyo Xtreme Racer 2 | NA | ??? | ??? | Perfect | NATIVE | 0221DEF8 43700000; alternate 0221DEF8 3F400000 conflicts with listed 43700000 [post #780150](https://assemblergames-archive.com/thread-50471-post-780150.html#pid780150) |
 | Tom Clancy's Rainbow Six | NA | ??? | ??? | ??? | ??? | |
 | Tom Clancy's Rainbow Six | EU | ??? | ??? | ??? | ??? | |
 | Tom Clancy's Rainbow Six: Rogue Spear | NA | ??? | ??? | ??? | ??? | |
-| Tomb Raider: The Last Revelation | NA | ??? | ??? | ??? | ??? | |
-| Tomb Raider: The Last Revelation | EU | ??? | ??? | ??? | ??? | |
+| Tomb Raider: The Last Revelation | NA | ??? | ??? | ??? | ??? | US candidate 02E13664 3FE38E39, 02E134E8 40EDC28F, 02E37A34 44558000 [p.109 #1081](https://assemblergames-archive.com/thread-50471-page-109.html) |
+| Tomb Raider: The Last Revelation | EU | ??? | ??? | ??? | ??? | PAL-UK 02B75E28 3EC00000; extra-geometry clipping; earlier cropped candidate 02C0BC74 3FA66666 superseded [post #779128](https://assemblergames-archive.com/thread-50471-post-779128.html#pid779128) [post #782551](https://assemblergames-archive.com/thread-50471-post-782551.html#pid782551) |
 | Tomb Raider Chronicles | EU | ??? | ??? | ??? | ??? | |
-| Tony Hawk's Pro Skater | NA | None | Perfect | ??? |01103DC8 00000009| |
-| Tony Hawk's Pro Skater | EU | None | Perfect | ??? | 01103DC8 00000009 | |
-| Tony Hawk's Pro Skater 2 | NA | None | Clipping | Perfect | 010CC248 00000009 | 021D77A0 3FA66666 |
+| Tony Hawk's Pro Skater | NA | None | Perfect | ??? |01103DC8 00000009| 02160D80 0000000A, 02160D7C 0000000A; source reports first three stages without clipping; later post says works on US [p.71 #703](https://assemblergames-archive.com/thread-50471-page-71.html) [p.140 #1398](https://assemblergames-archive.com/thread-50471-page-140.html) |
+| Tony Hawk's Pro Skater | EU | None | Perfect | ??? | 01103DC8 00000009 | PAL 02160D80 0000000A, 02160D7C 0000000A; first three stages reported without clipping [p.70 #698](https://assemblergames-archive.com/thread-50471-page-70.html) |
+| Tony Hawk's Pro Skater 2 | NA | None | Clipping | Perfect | 010CC248 00000009 | 021D77A0 3FA66666; additional extra-geometry code 021D779C 3F400000; heavy clipping; existing cropped code reportedly crashes on real hardware [post #779128](https://assemblergames-archive.com/thread-50471-post-779128.html#pid779128) [post #783151](https://assemblergames-archive.com/thread-50471-post-783151.html#pid783151) |
 | Tony Hawk's Pro Skater 2 | EU | None | Clipping | Perfect | ??? | 021D7C20 3FA66666 |
 | Toy Commander | JP | ??? | ??? | ??? | ??? | |
 | Toy Commander | NA | ??? | ??? | ??? | ??? | |
@@ -576,22 +583,23 @@
 | Vanishing Point | EU | ??? | ??? | Perfect | ??? | 020C6B90 43F00000, 020C6B94 43870000 |
 | Vigilante 8: 2nd Offense | NA | ??? | ??? | ??? | NATIVE | |
 | Virtua Athlete 2000 | JP | ??? | ??? | ??? | ??? | |
-| Virtua Athlete 2000 | EU | ??? | ??? | ??? | ??? | |
+| Virtua Athlete 2000 | EU | ??? | ??? | ??? | ??? | thread posts only Demul 2C-format values; no CodeBreaker-ready code identified [p.67 #662](https://assemblergames-archive.com/thread-50471-page-67.html) |
 | Virtua Cop 2 | JP | ??? | ??? | ??? | ??? | |
-| Virtua Fighter 3tb | JP | ??? | ??? | Perfect | ??? | 02199FB0 43700000 |
+| Virtua Fighter 3tb | JP | ??? | ??? | Perfect | ??? | 02199FB0 43700000; earlier 02199FB0 43800000 value is overwide; current 43700000 is the 16:9 setting [post #777476](https://assemblergames-archive.com/thread-50471-post-777476.html#pid777476) [post #778072](https://assemblergames-archive.com/thread-50471-post-778072.html#pid778072) |
 | Virtua Fighter 3tb | NA | ??? | ??? | Perfect | NATIVE | 0219D518 43700000 |
 | Virtua Fighter 3tb | EU | ??? | ??? | Perfect | ??? | 0219D718 43700000 |
 | Virtua Striker 2 | JP | ??? | ??? | ??? | ??? | |
 | Virtua Striker 2 | EU | ??? | ??? | ??? | ??? | |
 | Virtua Tennis / Power Smash | JP | ??? | ??? | ??? | ??? | |
 | Virtua Tennis / Power Smash | NA | ??? | ??? | Perfect | NATIVE | 02450A90 43700000 |
-| Virtua Tennis / Power Smash | EU | ??? | ??? | Perfect | ??? | 02456378 43700000 |
+| Virtua Tennis / Power Smash | EU | ??? | ??? | Perfect | ??? | 02456378 43700000; alternate PAL version candidate 024562F8 43700000; chart value 02456378 43700000 is specifically v1.001 [p.76 #759](https://assemblergames-archive.com/thread-50471-page-76.html) |
 | Virtua Tennis 2 / Tennis 2K2 | JP | ??? | ??? | ??? | ??? | |
 | Virtua Tennis 2 / Tennis 2K2 | NA | ??? | ??? | ??? | NATIVE | |
 | Virtua Tennis 2 / Tennis 2K2 | EU | ??? | ??? | Perfect | ??? | 024A4A20 43700000 |
 | Virtual-On: Oratorio Tangram | JP | ??? | ??? | ??? | ??? | |
 | Virtual-On: Oratorio Tangram | NA | ??? | ??? | ??? | NATIVE | |
 | V-Rally 2: Expert Edition | EU | ??? | ??? | ??? | ??? | |
+| Volgarr the Viking | Unspecified | ??? | ??? | ??? | ??? | 023A514C 3F400000, 023A6170 00000356; region/revision and test result not stated [p.71 #708](https://assemblergames-archive.com/thread-50471-page-71.html) |
 | Wacky Races | NA | ??? | ??? | ??? | ??? | |
 | Wacky Races | EU | ??? | ??? | ??? | ??? | |
 | Walt Disney World Quest: Magical Racing Tour | NA | ??? | ??? | ??? | ??? | |
@@ -601,7 +609,7 @@
 | Web Browser | EU | ??? | ??? | ??? | ??? | |
 | Wetrix+ | NA | ??? | ??? | ??? | NATIVE | |
 | Wetrix+ | EU | ??? | ??? | Perfect | ??? | 0275281C 3F400000 |
-| What's Shenmue | JP | ??? | ??? | Perfect | ??? | 0220BB68 43700000, 021ACBD0 7C1ACC60, 021B9ADC 3F400000 |
+| What's Shenmue | JP | ??? | ??? | Perfect | ??? | 0220BB68 43700000, 021ACBD0 7C1ACC60, 021B9ADC 3F400000; earlier 0220BB68 43800000 value is overwide; chart's 43700000 is the 16:9 setting [post #777476](https://assemblergames-archive.com/thread-50471-post-777476.html#pid777476) [post #778072](https://assemblergames-archive.com/thread-50471-post-778072.html#pid778072) |
 | Who Wants to Beat Up a Millionaire | NA | ??? | ??? | ??? | NATIVE | |
 | Who Wants to Be a Millionaire? | EU | ??? | ??? | ??? | NATIVE | |
 | Wild Metal | NA | ??? | ??? | ??? | ??? | |
@@ -615,12 +623,13 @@
 | Worms World Party | EU | ??? | ??? | ??? | ??? | |
 | WWF Attitude | NA | ??? | ??? | ??? | ??? | |
 | WWF Royal Rumble | NA | ??? | ??? | ??? | ??? | |
+| WWF Royal Rumble | EU | ??? | ??? | Clipping | ??? | PAL v1.000: 02247920 3F400000, 022478F0 43F00000; wider-FOV variants 43A00000 or 43700000; paused characters stretch and player-position issues reported [p.44 #440](https://assemblergames-archive.com/thread-50471-page-44.html) |
 | Xtreme Sports | NA | ??? | ??? | ??? | ??? | |
 | Xtreme Sports | EU | ??? | ??? | ??? | ??? | |
 | Yellow Brick Road | JP | ??? | ??? | ??? | ??? | |
 | Yukawa Moto Senmu no Otakara Sagashi | JP | ??? | ??? | ??? | ??? | |
 | Zero Gunner 2 | JP | ??? | ??? | Perfect | NATIVE | 02323CB0 43700000, 021ACBD0 0001ACC60, 021B9ADC 3F400000 |
 | Zombie Revenge | JP | ??? | ??? | Perfect | ??? | 02948B18 43700000 |
-| Zombie Revenge | NA | ??? | ??? | Perfect | NATIVE | 02948058 43700000 |
+| Zombie Revenge | NA | ??? | ??? | Perfect | NATIVE | 02948058 43700000; earlier 02948058 43800000 value is overwide; chart's 43700000 is the 16:9 setting [post #777476](https://assemblergames-archive.com/thread-50471-post-777476.html#pid777476) [post #778072](https://assemblergames-archive.com/thread-50471-post-778072.html#pid778072) |
 | Zombie Revenge | EU | ??? | ??? | Perfect | ??? | 029484E8 43700000 |
 | Zusar Vasar | JP | ??? | ??? | Perfect | ??? | 024B0218 3F400000 |
